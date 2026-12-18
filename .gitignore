@@ -25,3 +25,21 @@ rustc-ice-*.txt
 .env
 .env.*
 .DS_Store
+# Local mentorship tools
+/arthasky.py
+/ARTHASKY.md
+__pycache__/
+
+# Frontend
+node_modules/
+.svelte-kit/
+build/
+dist/
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Environment template
+!.env.example
