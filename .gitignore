@@ -25,9 +25,7 @@ rustc-ice-*.txt
 .env
 .env.*
 .DS_Store
-# Local mentorship tools
-/arthasky.py
-/ARTHASKY.md
+
 __pycache__/
 
 # Frontend
