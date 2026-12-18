@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/arthasky-cli"]
+resolver = "2"
